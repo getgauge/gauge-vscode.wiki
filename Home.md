@@ -1,1 +1,2 @@
-Welcome to the gauge-vscode wiki!
+* User Documentation - [README](https://github.com/getgauge/gauge-vscode/blob/master/README.md) of this repo has the user documentation
+* [Technical Documentation](https://github.com/getgauge/gauge-vscode/wiki/Technical-Documentation)
