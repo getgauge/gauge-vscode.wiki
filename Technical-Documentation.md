@@ -9,7 +9,12 @@ For the following IDE features Gauge-vscode uses the [Language server protocol](
 * Diagnostics - step implementation not found
 * References - step, concept references
 * Code Lens - show code lens to invoke Run, Debug Specs/Scenarios
-* List specs/scenarios - custom LSP to list specs, scenarios
+* Rename - refactor a step or a concept
+
+Custom LSP calls
+* List specs/scenarios - to list specs, scenarios in the Test Explorer
+* Generate stubs - the implementation code to generate a step, concept
+* Execution status - fetch the execution status of the current execution to display on status bar
 
 For the following IDE features Gauge-vscode does not use the Language server protocol
 * Welcome Page - show Gauge Welcome Page
